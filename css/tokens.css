@@ -1,0 +1,132 @@
+/* Biafra Tours Safari — design tokens */
+@import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Karla:ital,wght@0,400;0,500;0,600;1,400&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,500&family=Rock+Salt&display=swap");
+
+:root {
+  /* Color — logo burnt orange + white/black */
+  --color-ivory: #f7f2ea;
+  --color-paper: #f0e8dc;
+  --color-sand: #e5d9c8;
+  --color-ink: #0d0d0d;
+  --color-muted: #5c5348;
+  --color-primary: #b86500;
+  --color-brand: #b86500;
+  --color-brand-orange: #b86500;
+  --color-brand-green: #b86500; /* legacy name → brand orange */
+  --color-brand-blue: #b86500; /* DEPRECATED alias — value is burnt orange, not blue */
+  --color-brand-yellow: #e0a84a;
+  --color-olive: var(--color-brand-orange);
+  --color-moss: #964f00;
+  --color-forest: #6b3a00;
+  --color-deep: #1a1008;
+  --color-gold: var(--color-brand-yellow);
+  --color-gold-soft: #efc878;
+  --color-clay: #a56a35;
+  --color-maasai: #c1121f;
+  --color-bead: #b86500;
+  --color-ochre: #c58a3c;
+  --color-zebra: #0d0d0d;
+  --color-zebra-soft: #faf7f2;
+  --color-line: rgba(13, 13, 13, 0.14);
+  --color-line-strong: rgba(13, 13, 13, 0.22);
+  --color-on-dark: #ffffff;
+  --color-on-dark-muted: rgba(255, 255, 255, 0.78);
+  --color-focus: var(--color-brand-orange);
+  --color-danger: #8b3a2f;
+  --color-success: #2f6b4f;
+  --color-sky: #d4892a;
+  --color-sky-soft: #e8b86a;
+
+  /* Typography */
+  --font-serif: "Literata", "Palatino Linotype", Palatino, Georgia, serif;
+  --font-script: "Caveat", "Segoe Print", cursive;
+  --font-paint: "Rock Salt", "Caveat", cursive;
+  --font-sans: "Karla", "Avenir Next", "Segoe UI", sans-serif;
+  --fs-xs: clamp(0.68rem, 0.65rem + 0.15vw, 0.75rem);
+  --fs-sm: clamp(0.82rem, 0.78rem + 0.2vw, 0.92rem);
+  --fs-base: clamp(1rem, 0.96rem + 0.2vw, 1.08rem);
+  --fs-md: clamp(1.05rem, 1rem + 0.3vw, 1.18rem);
+  --fs-lg: clamp(1.25rem, 1.1rem + 0.6vw, 1.55rem);
+  --fs-xl: clamp(1.7rem, 1.35rem + 1.2vw, 2.4rem);
+  --fs-2xl: clamp(2.2rem, 1.6rem + 2vw, 3.4rem);
+  --fs-3xl: clamp(2.6rem, 1.8rem + 2.8vw, 4.5rem);
+  --fs-hero: clamp(3.1rem, 2rem + 4.2vw, 6.4rem);
+  --lh-tight: 0.96;
+  --lh-snug: 1.15;
+  --lh-body: 1.65;
+  --lh-loose: 1.75;
+  --tracking-kicker: 0.22em;
+  --tracking-nav: 0.14em;
+  --tracking-btn: 0.16em;
+  --measure-narrow: 36rem;
+  --measure-prose: 44rem;
+  --measure-wide: 68rem;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-7: 2rem;
+  --space-8: 2.5rem;
+  --space-9: 3.25rem;
+  --space-10: 4.5rem;
+  --space-11: 6rem;
+  --space-12: 8rem;
+  --gutter: clamp(1.1rem, 3.2vw, 3rem);
+  --section-y: clamp(4.25rem, 8vw, 7.5rem);
+  --gap-grid: clamp(0.85rem, 1.6vw, 1.5rem);
+
+  /* Sizing */
+  --container-sm: 40rem;
+  --container-md: 64rem;
+  --container-lg: 76rem;
+  --container-xl: 92rem;
+  --logo-sm: clamp(3.25rem, 7vw, 4.75rem);
+  --logo-md: 5.5rem;
+  --header-h: calc(var(--logo-sm) + 1.15rem);
+  --btn-h: 3rem;
+  --input-h: 2.85rem;
+  --radius-none: 0;
+  --radius-sm: 2px;
+  --radius-pill: 999px;
+
+  /* Borders & shadows */
+  --border: 1px solid var(--color-line);
+  --border-strong: 1px solid var(--color-line-strong);
+  --shadow-soft: 0 12px 40px rgba(26, 16, 8, 0.14);
+  --shadow-lift: 0 18px 48px rgba(26, 16, 8, 0.2);
+  --shadow-modal: 0 28px 70px rgba(13, 13, 13, 0.38);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration: 280ms;
+  --duration-slow: 700ms;
+
+  /* Breakpoints (reference for JS/docs; media queries use px) */
+  --bp-xs: 375px;
+  --bp-sm: 480px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1200px;
+  --bp-2xl: 1440px;
+
+  /* Legacy aliases used across the site */
+  --ivory: var(--color-ivory);
+  --paper: var(--color-paper);
+  --sand: var(--color-sand);
+  --ink: var(--color-ink);
+  --muted: var(--color-muted);
+  --olive: var(--color-olive);
+  --moss: var(--color-moss);
+  --forest: var(--color-forest);
+  --deep: var(--color-deep);
+  --gold: var(--color-gold);
+  --gold-soft: var(--color-gold-soft);
+  --clay: var(--color-clay);
+  --line: var(--color-line);
+  --serif: var(--font-serif);
+  --sans: var(--font-sans);
+}

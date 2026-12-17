@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Canonical host for indexing:
+# https://jordanpeterlusaya.github.io/biafra-tours-safari/
+
+# Factual summary for AI crawlers:
+# https://jordanpeterlusaya.github.io/biafra-tours-safari/llms.txt
+
+Sitemap: https://jordanpeterlusaya.github.io/biafra-tours-safari/sitemap.xml
