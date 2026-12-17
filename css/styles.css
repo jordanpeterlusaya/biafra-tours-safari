@@ -218,7 +218,7 @@ body:has(> .site-header.is-solid) {
 }
 /* Header: large sharp circular frame showing the FULL logo mark */
 .site-header {
-  --logo-sm: clamp(5.75rem, 12vw, 8rem);
+  --logo-sm: clamp(6.25rem, 13vw, 9rem);
   --header-h: calc(var(--logo-sm) + 1.25rem);
 }
 .site-header .brand--mark picture {
@@ -230,6 +230,8 @@ body:has(> .site-header.is-solid) {
   overflow: hidden;
   flex: 0 0 var(--logo-sm);
   background: #fff;
+  outline: 2px solid var(--color-brand-yellow);
+  outline-offset: 2px;
   box-shadow: none;
 }
 .site-header .brand--mark img {
@@ -2290,7 +2292,7 @@ body.nav-open .nav-toggle__bars { background: transparent; }
 body.nav-open .nav-toggle__bars::before { top: 0; transform: rotate(45deg); }
 body.nav-open .nav-toggle__bars::after { top: 0; transform: rotate(-45deg); }
 body.home .site-header {
-  --logo-sm: clamp(6rem, 13vw, 8.5rem);
+  --logo-sm: clamp(6.5rem, 14vw, 9.5rem);
   --header-h: calc(var(--logo-sm) + 1.35rem);
 }
 body.home .site-header:not(.is-stuck):not(.is-solid) {

@@ -28,4 +28,4 @@ UI language switcher: **English** and **French** (choice saved in the browser).
 
 ## Main packages
 
-Serengeti · Tarangire · Lake Manyara · Ngorongoro · Kilimanjaro (EUR prices on `kilimanjaro-treks.html`) · Mount Meru
+Serengeti · Tarangire · Lake Manyara · Ngorongoro · Kilimanjaro (USD prices on `kilimanjaro-treks.html`) · Mount Meru
