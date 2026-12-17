@@ -19,9 +19,9 @@ Then visit http://127.0.0.1:8000/
 
 ## Brand notes
 
-- Official logo: `images/brand/biafra-tours-safari.svg` with PNG/WebP variants
+- Official logo: `images/brand/biafra-tours-safari.png` with a WebP variant
 - Favicon / apple touch: `favicon.ico`, `images/favicon-32x32.png`, and `images/apple-touch-icon.png`
-- Theme: burnt orange primary with white/black accents
+- Theme: forest green primary with gold accents and ivory backgrounds
 - Social: WhatsApp is live. Facebook / Instagram / TikTok / YouTube URLs pending — add when available.
 
 ## Languages

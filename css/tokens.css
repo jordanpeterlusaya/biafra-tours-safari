@@ -2,27 +2,27 @@
 @import url("https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Karla:ital,wght@0,400;0,500;0,600;1,400&family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,600;0,7..72,700;1,7..72,500&family=Rock+Salt&display=swap");
 
 :root {
-  /* Color — logo burnt orange + white/black */
+  /* Color — Biafra forest green and gold */
   --color-ivory: #f7f2ea;
   --color-paper: #f0e8dc;
   --color-sand: #e5d9c8;
   --color-ink: #0d0d0d;
   --color-muted: #5c5348;
-  --color-primary: #b86500;
-  --color-brand: #b86500;
-  --color-brand-orange: #b86500;
-  --color-brand-green: #b86500; /* legacy name → brand orange */
-  --color-brand-blue: #b86500; /* DEPRECATED alias — value is burnt orange, not blue */
-  --color-brand-yellow: #e0a84a;
-  --color-olive: var(--color-brand-orange);
-  --color-moss: #964f00;
-  --color-forest: #6b3a00;
-  --color-deep: #1a1008;
+  --color-primary: #0b3522;
+  --color-brand: #0b3522;
+  --color-brand-orange: #0b3522;
+  --color-brand-green: #0b3522;
+  --color-brand-blue: #0b3522;
+  --color-brand-yellow: #d9aa36;
+  --color-olive: #28583b;
+  --color-moss: #28583b;
+  --color-forest: #0b3522;
+  --color-deep: #061d14;
   --color-gold: var(--color-brand-yellow);
-  --color-gold-soft: #efc878;
+  --color-gold-soft: #f0cd70;
   --color-clay: #a56a35;
   --color-maasai: #c1121f;
-  --color-bead: #b86500;
+  --color-bead: #d9aa36;
   --color-ochre: #c58a3c;
   --color-zebra: #0d0d0d;
   --color-zebra-soft: #faf7f2;
@@ -30,11 +30,11 @@
   --color-line-strong: rgba(13, 13, 13, 0.22);
   --color-on-dark: #ffffff;
   --color-on-dark-muted: rgba(255, 255, 255, 0.78);
-  --color-focus: var(--color-brand-orange);
+  --color-focus: var(--color-brand-yellow);
   --color-danger: #8b3a2f;
   --color-success: #2f6b4f;
-  --color-sky: #d4892a;
-  --color-sky-soft: #e8b86a;
+  --color-sky: #d9aa36;
+  --color-sky-soft: #f0cd70;
 
   /* Typography */
   --font-serif: "Literata", "Palatino Linotype", Palatino, Georgia, serif;
