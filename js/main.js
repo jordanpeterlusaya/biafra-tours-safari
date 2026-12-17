@@ -427,7 +427,7 @@
         { src: "images/jetty-water.jpg", caption: "Turquoise water" },
         { src: "images/dinner-rocks.jpg", caption: "Dinner above the rocks" },
         { src: "images/stone-town.jpg", caption: "Stone Town waterfront" },
-        { src: "images/zanzibar-map.jpg", caption: "Tourist map of Zanzibar and Pemba" }
+        { src: "images/zanzibar-map.jpg?v=biafra-map-logo-20261217", caption: "Tourist map of Zanzibar and Pemba" }
       ]
     }
   };
