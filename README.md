@@ -4,8 +4,6 @@ Private wildlife safaris, Kilimanjaro and Mount Meru treks, and Tanzania journey
 
 **Brand:** Biafra Tours Safari  
 WhatsApp: [0786978076](https://wa.me/255786978076)
-Email: [Safarioiseauoiseau@yahoo.com](mailto:Safarioiseauoiseau@yahoo.com)  
-Address: Arusha, Tanzania · P.O. BOX 16438 · Maji ya chai, Near Doly Estate, Arumeru
 
 ## Site
 
