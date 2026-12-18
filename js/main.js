@@ -228,7 +228,9 @@
 
       // Use the smaller mobile file on narrow viewports; keep poster until play starts.
       var preferMobile = window.matchMedia("(max-width: 767px)").matches;
-      var heroSrc = preferMobile ? "videos/hero-mobile.mp4" : "videos/hero.mp4";
+      var heroSrc = preferMobile ?
+        "videos/hero-mobile.mp4?v=hero-cut-20261218" :
+        "videos/hero.mp4?v=hero-cut-20261218";
       if ((heroVideo.getAttribute("src") || "").indexOf(heroSrc) === -1) {
         heroVideo.src = heroSrc;
       }
