@@ -321,7 +321,7 @@
     });
   }
 
-  /* Up to six strongest photos per place. Incomplete parks stay lean. */
+  /* Curated photo sets for each place. Incomplete parks stay lean. */
   var GALLERY_ALBUMS = {
     serengeti: {
       title: "Serengeti",
@@ -331,7 +331,9 @@
         { src: "images/migration-plain.jpg", caption: "Wildebeest and zebra on the plain" },
         { src: "images/serengeti.jpg", caption: "Safari among the herds" },
         { src: "images/lions-track.jpg", caption: "Pride on the track" },
-        { src: "images/cheetah.jpg", caption: "Cheetah" }
+        { src: "images/cheetah.jpg", caption: "Cheetah" },
+        { src: "images/serengeti-ostriches.jpg", caption: "Ostriches on the Serengeti plains" },
+        { src: "images/serengeti-lion.jpg", caption: "Lion on the Serengeti" }
       ]
     },
     ngorongoro: {
@@ -342,7 +344,9 @@
         { src: "images/lions-water.jpg", caption: "Lions by the water" },
         { src: "images/rhino.jpg", caption: "Black rhino country" },
         { src: "images/buffalo.jpg", caption: "Buffalo in the crater grass" },
-        { src: "images/maasai-sunset.jpg", caption: "Maasai country beside the crater" }
+        { src: "images/maasai-sunset.jpg", caption: "Maasai country beside the crater" },
+        { src: "images/ngorongoro-rhinos.jpg", caption: "Rhinoceroses grazing in Ngorongoro" },
+        { src: "images/ngorongoro-hyena.jpg", caption: "Hyena resting by the water in Ngorongoro" }
       ]
     },
     kilimanjaro: {
@@ -427,7 +431,8 @@
         { src: "images/jetty-water.jpg", caption: "Turquoise water" },
         { src: "images/dinner-rocks.jpg", caption: "Dinner above the rocks" },
         { src: "images/stone-town.jpg", caption: "Stone Town waterfront" },
-        { src: "images/zanzibar-map.jpg?v=biafra-map-logo-20261217", caption: "Tourist map of Zanzibar and Pemba" }
+        { src: "images/zanzibar-map.jpg?v=biafra-map-logo-20261217", caption: "Tourist map of Zanzibar and Pemba" },
+        { src: "images/zanzibar-dhow.jpg", caption: "Dhow trip off the coast of Zanzibar" }
       ]
     }
   };
