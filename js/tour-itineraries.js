@@ -64,11 +64,11 @@
     "pkg.meru.title": {
       duration: "3–4 days",
       services: mountainServices,
-      note: "This is a proposed outline for the advertised trek length. The route card identifies Arusha National Park and Socialist Peak; confirm the exact gate, hut allocation, ranger arrangements and whether the advertised duration includes the final descent.",
+      note: "This is a proposed outline for the advertised trek length. Confirm the exact gate, hut allocation, ranger arrangements and whether the advertised duration includes the final descent.",
       days: [
-        { title: "Momella Gate to Miriakamba Hut", activity: "Complete park entry formalities and begin the guided ascent through forest and open glades. Wildlife may be seen along the trail but sightings are not guaranteed.", stay: "Miriakamba Hut is a commonly used route stop; confirm that it is the overnight stop on your booked itinerary.", travel: "Transfer to the confirmed park gate; ranger and guide arrangements must be confirmed." },
+        { title: "Momella Gate to Miriakamba Hut", activity: "Complete entry formalities and begin the guided ascent through forest and open glades. Wildlife may be seen along the trail but sightings are not guaranteed.", stay: "Miriakamba Hut is a commonly used route stop; confirm that it is the overnight stop on your booked itinerary.", travel: "Transfer to the confirmed trailhead; ranger and guide arrangements must be confirmed." },
         { title: "Miriakamba to Saddle Hut", activity: "Continue uphill through changing vegetation to the Saddle area. The pace and any acclimatisation activity are set by the guide and conditions.", stay: "Saddle Hut is a commonly used route stop; confirm the overnight arrangement and facilities." },
-        { title: "Socialist Peak and descent", activity: "Make the summit attempt on the route agreed with the guide, then descend according to the confirmed schedule. Summit success is not guaranteed.", stay: "The overnight stop after the summit, if included, depends on the selected three- or four-day itinerary.", travel: "The return to the park gate and transfer out must be confirmed against the advertised duration." },
+        { title: "Summit attempt and descent", activity: "Make the summit attempt on the route agreed with the guide, then descend according to the confirmed schedule. Summit success is not guaranteed.", stay: "The overnight stop after the summit, if included, depends on the selected three- or four-day itinerary.", travel: "The return to the trailhead and transfer out must be confirmed against the advertised duration." },
         { title: "Optional additional descent or recovery day", activity: "The four-day option may allow a less compressed descent or recovery day; the exact activity and overnight stop are not specified in the listing.", optional: true }
       ]
     },
