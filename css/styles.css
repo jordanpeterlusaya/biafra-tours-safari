@@ -679,6 +679,25 @@ body:has(> .site-header.is-solid) {
   color: var(--color-muted);
   font-size: var(--fs-sm);
 }
+.tour-itinerary {
+  margin-top: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: var(--border);
+  color: var(--color-muted);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-body);
+}
+.tour-itinerary summary {
+  color: var(--color-forest);
+  cursor: pointer;
+  font-weight: 600;
+}
+.tour-itinerary[open] summary { margin-bottom: var(--space-3); }
+.tour-itinerary ol { margin: 0; padding: 0; list-style: none; }
+.tour-itinerary li + li { margin-top: var(--space-3); }
+.tour-itinerary li strong { color: var(--color-ink); }
+.tour-itinerary li p { margin: 0.35rem 0 0; }
+.tour-itinerary li p strong { color: var(--color-ink); }
 .pkg-itinerary summary {
   color: var(--color-forest);
   cursor: pointer;
