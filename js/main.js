@@ -118,7 +118,7 @@
       '<label><span data-i18n="form.phone">Phone / WhatsApp</span> <input name="phone" type="tel" required autocomplete="tel" placeholder="Your phone number"></label>' +
       '<label><span data-i18n="form.travellers">Travellers</span> <input name="travellers" inputmode="numeric" required placeholder="2"></label>' +
       "</div>" +
-      '<label><span data-i18n="form.dates">Travel dates</span> <input name="dates" required placeholder="June 2026, 8 days" data-i18n-placeholder="form.ph.dates"></label>' +
+      '<label><span data-i18n="form.dates">Travel dates</span> <input name="dates" required placeholder="e.g. June 2027, 8 days" data-i18n-placeholder="form.ph.dates"></label>' +
       '<label><span data-i18n="form.accommodation">Accommodation</span>' +
       '<select name="accommodation" required>' +
       '<option value="" data-i18n="form.chooseLevel">Choose a level</option>' +

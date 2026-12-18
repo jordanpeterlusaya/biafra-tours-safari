@@ -672,6 +672,34 @@ body:has(> .site-header.is-solid) {
 }
 .pkg-more[hidden] { display: none !important; }
 .pkg-more p { color: var(--color-muted); font-size: var(--fs-sm); }
+.pkg-itinerary {
+  margin-top: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: var(--border);
+  color: var(--color-muted);
+  font-size: var(--fs-sm);
+}
+.pkg-itinerary summary {
+  color: var(--color-forest);
+  cursor: pointer;
+  font-weight: 600;
+}
+.pkg-itinerary[open] summary { margin-bottom: var(--space-3); }
+.pkg-itinerary ol { margin: 0; padding: 0; list-style: none; }
+.pkg-itinerary li + li { margin-top: var(--space-3); }
+.pkg-itinerary li strong { color: var(--color-ink); }
+.pkg-itinerary__note {
+  margin: 0 0 var(--space-3);
+  font-size: var(--fs-xs);
+  line-height: var(--lh-body);
+}
+.itinerary-note {
+  max-width: var(--measure-narrow);
+  margin: 0 auto var(--space-6);
+  color: var(--color-muted);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-body);
+}
 .pkg-actions,
 .tour-actions {
   display: flex;
@@ -1621,7 +1649,10 @@ body.nav-open { overflow: hidden; }
 }
 .pkg-grid .pkg:not(:first-child) .pkg-route,
 .pkg-grid .pkg:not(:first-child) .pkg-summary,
+.pkg-grid .pkg:not(:first-child) .pkg-itinerary,
 .pkg-grid .pkg:not(:first-child) .pkg-more p { color: rgba(244, 239, 230, 0.82); }
+.pkg-grid .pkg:not(:first-child) .pkg-itinerary summary,
+.pkg-grid .pkg:not(:first-child) .pkg-itinerary li strong { color: var(--color-gold-soft); }
 .pkg-grid .pkg:not(:first-child) .pkg-meta { color: var(--color-gold-soft); }
 .pkg-grid .pkg:not(:first-child) h3 { font-style: italic; font-size: clamp(1.8rem, 2vw, 2.4rem); }
 .pkg-grid .pkg:first-child {
@@ -1630,8 +1661,11 @@ body.nav-open { overflow: hidden; }
 }
 .pkg-grid .pkg:first-child .pkg-body { background: var(--color-deep); color: var(--color-on-dark); }
 .pkg-grid .pkg:first-child .pkg-summary,
+.pkg-grid .pkg:first-child .pkg-itinerary,
 .pkg-grid .pkg:first-child .pkg-more p,
 .pkg-grid .pkg:first-child .pkg-route { color: rgba(244, 239, 230, 0.82); }
+.pkg-grid .pkg:first-child .pkg-itinerary summary,
+.pkg-grid .pkg:first-child .pkg-itinerary li strong { color: var(--color-gold-soft); }
 .pkg-grid .pkg:first-child .pkg-meta { color: var(--color-gold-soft); }
 .pkg-grid .pkg:first-child h3 { font-style: italic; font-size: clamp(2.4rem, 3vw, 3.6rem); }
 .section-head h2,
@@ -1905,14 +1939,27 @@ input, select, textarea {
 }
 .pkg-grid .pkg .pkg-route,
 .pkg-grid .pkg .pkg-summary,
+.pkg-grid .pkg .pkg-itinerary,
 .pkg-grid .pkg .pkg-more p,
 .pkg-grid .pkg:first-child .pkg-route,
 .pkg-grid .pkg:first-child .pkg-summary,
+.pkg-grid .pkg:first-child .pkg-itinerary,
 .pkg-grid .pkg:first-child .pkg-more p,
 .pkg-grid .pkg:not(:first-child) .pkg-route,
 .pkg-grid .pkg:not(:first-child) .pkg-summary,
+.pkg-grid .pkg:not(:first-child) .pkg-itinerary,
 .pkg-grid .pkg:not(:first-child) .pkg-more p {
   color: #5f574e;
+}
+.pkg-grid .pkg .pkg-itinerary summary,
+.pkg-grid .pkg:first-child .pkg-itinerary summary,
+.pkg-grid .pkg:not(:first-child) .pkg-itinerary summary {
+  color: var(--color-brand-green);
+}
+.pkg-grid .pkg .pkg-itinerary li strong,
+.pkg-grid .pkg:first-child .pkg-itinerary li strong,
+.pkg-grid .pkg:not(:first-child) .pkg-itinerary li strong {
+  color: #171411;
 }
 .pkg-grid .pkg .pkg-meta,
 .pkg-grid .pkg:first-child .pkg-meta,
