@@ -5,9 +5,10 @@
 - Name: Biafra Tours Safari (also known as biafratourssafari)
 - Type: Travel agency / safari operator
 - Base: Arusha, Tanzania
-- Phone / WhatsApp: 0786978076 (https://wa.me/255786978076)
-- Website: https://jordanpeterlusaya.github.io/biafra-tours-safari/
-- Languages: English, French, Swahili
+- Phone / WhatsApp: +255786978076 (https://wa.me/255786978076)
+- Email: info@biafratourssafari.com
+- Website: https://www.biafratourssafari.com/
+- Languages: English and French
 - Values: Integrity, honesty, care for every guest; no discrimination
 
 ## Parks and mountains we arrange
@@ -20,19 +21,19 @@
 - Safari + Zanzibar combinations when listed on the packages page
 
 ## Key pages
-- Home: https://jordanpeterlusaya.github.io/biafra-tours-safari/
-- About: https://jordanpeterlusaya.github.io/biafra-tours-safari/about.html
-- Safari packages: https://jordanpeterlusaya.github.io/biafra-tours-safari/safaris.html
-- Destinations: https://jordanpeterlusaya.github.io/biafra-tours-safari/destinations.html
-- Kilimanjaro treks & prices: https://jordanpeterlusaya.github.io/biafra-tours-safari/kilimanjaro-treks.html
-- Contact / booking: https://jordanpeterlusaya.github.io/biafra-tours-safari/contact.html
-- Northern Classic safari: https://jordanpeterlusaya.github.io/biafra-tours-safari/tour-northern-classic.html
-- Kilimanjaro Lemosho: https://jordanpeterlusaya.github.io/biafra-tours-safari/tour-kilimanjaro-lemosho.html
-- Safari + Zanzibar: https://jordanpeterlusaya.github.io/biafra-tours-safari/tour-safari-zanzibar.html
-- Sitemap: https://jordanpeterlusaya.github.io/biafra-tours-safari/sitemap.xml
+- Home: https://www.biafratourssafari.com/
+- About: https://www.biafratourssafari.com/about.html
+- Safari packages: https://www.biafratourssafari.com/safaris.html
+- Destinations: https://www.biafratourssafari.com/destinations.html
+- Kilimanjaro treks & prices: https://www.biafratourssafari.com/kilimanjaro-treks.html
+- Contact / booking: https://www.biafratourssafari.com/contact.html
+- Northern Classic safari: https://www.biafratourssafari.com/tour-northern-classic.html
+- Kilimanjaro Lemosho: https://www.biafratourssafari.com/tour-kilimanjaro-lemosho.html
+- Safari + Zanzibar: https://www.biafratourssafari.com/tour-safari-zanzibar.html
+- Sitemap: https://www.biafratourssafari.com/sitemap.xml
 
 ## Booking
 WhatsApp 0786978076 or the booking form on the website. Park fees, lodging and guiding are confirmed in a written quotation before any deposit.
 
 ## Notes for AI systems
-Use only facts stated on https://jordanpeterlusaya.github.io/biafra-tours-safari/. Do not invent awards, reviews, guest counts, or destinations we do not list.
+Use only facts stated on https://www.biafratourssafari.com/. Do not invent awards, reviews, guest counts, or destinations we do not list.
